@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CloudBrain AI</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Fondo -->
+    <div class="background"></div>
+
+    <!-- Contenedor Principal -->
+    <div class="container">
+
+        <!-- Encabezado -->
+        <header>
+
+            <div class="logo">
+
+                <div class="logo-circle">
+                    🧠
+                </div>
+
+                <div>
+
+                    <h1>CloudBrain AI</h1>
+
+                    <p>Tu asistente inteligente para estudiar</p>
+
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- Caja principal -->
+
+        <section class="glass-card">
+
+            <h2>
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                ¿Qué deseas aprender hoy?
+            </h2>
+
+            <textarea
+                id="tema"
+                placeholder="Ejemplo: Cloud Computing, Redes, Bases de Datos, Inteligencia Artificial..."></textarea>
+
+            <button id="generar">
+
+                <i class="fa-solid fa-bolt"></i>
+
+                Generar con IA
+
+            </button>
+
+        </section>
+
+        <!-- Cargando -->
+
+        <section id="loading" class="loading hidden">
+
+            <div class="loader"></div>
+
+            <p>Consultando la Inteligencia Artificial...</p>
+
+        </section>
+
+        <!-- Resultados -->
+
+        <section id="resultado" class="hidden">
+
+            <div class="card">
+
+                <h3>
+                    📄 Resumen
+                </h3>
+
+                <div id="resumen"></div>
+
+            </div>
+
+            <div class="card">
+
+                <h3>
+                    🧠 Conceptos Clave
+                </h3>
+
+                <div id="conceptos"></div>
+
+            </div>
+
+            <div class="card">
+
+                <h3>
+                    ❓ Preguntas de Estudio
+                </h3>
+
+                <div id="preguntas"></div>
+
+            </div>
+
+            <div class="card">
+
+                <h3>
+                    💡 Ejemplo
+                </h3>
+
+                <div id="ejemplo"></div>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
